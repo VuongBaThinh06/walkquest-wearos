@@ -2,6 +2,16 @@
 
 A native Wear OS wearable fitness tracker built with **Kotlin**, **Jetpack Compose for Wear OS (Material 3)**, **MVVM + Clean Architecture**, and **Google Health Services API**. WalkQuest transforms daily step targets and live heart-rate zones into progressive trail milestones with real-time XP multipliers.
 
+## Demo Preview
+<img width="384" height="384" alt="image" src="https://github.com/user-attachments/assets/05ec06cf-13d8-4ef0-8cdd-311e6e0cbab0" />
+<img width="384" height="384" alt="image" src="https://github.com/user-attachments/assets/456fe1f3-5f6f-4214-9f88-678512a84579" />
+<img width="384" height="384" alt="image" src="https://github.com/user-attachments/assets/9f52ac98-48bc-47e9-9989-993eda3d720f" />
+<img width="384" height="384" alt="image" src="https://github.com/user-attachments/assets/d36406d6-fd72-4311-9fa3-ff81c3352350" />
+<img width="384" height="384" alt="image" src="https://github.com/user-attachments/assets/73912359-40ad-49f9-9b58-747c90aabb39" />
+<img width="384" height="384" alt="image" src="https://github.com/user-attachments/assets/08074cc4-2061-4896-b869-407359d5b50c" />
+
+
+
 ## Architecture & Engineering Highlights
 
 - **Clean MVVM & Unidirectional Data Flow:** Decoupled `domain` (`QuestProgressEngine`, `HeartRateZone`, `QuestStage`), `data` (`HealthSensorRepository`), and `presentation` (`WalkQuestViewModel`, `WalkQuestScreen`) layers exposing immutable UI state via `StateFlow<WalkQuestUiState>`.
